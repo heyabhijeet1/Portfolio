@@ -1,6 +1,9 @@
-# Portfolio
-Run: `npm install`, then `npm run dev` (Node 20+). Production check: `npm run build`.
-Deploy (Netlify or Vercel): push to GitHub, import the repo, build command `npm run build`, output folder `dist`.
-Edit links in `src/data/socialLinks.ts`, projects in `src/data/projects.ts`.
-Resume: add `public/resume.pdf` and set `resume.available = true`.
-Screenshots: save them as public/challenge.png and public/interview-ai.png (the frames appear automatically).
+# Abhijeet Vishwakarma · Portfolio
+
+**Full Stack Developer | React.js Developer**
+
+**Built with** React, TypeScript, Vite, Tailwind CSS and Lucide 💖
+
+**Featured work**
+- [The Challenge App](https://thechallengeapp.netlify.app/): challenges, milestones and consistency
+- [Interview AI](https://interview-ai-fullstack-project-1.onrender.com/): AI-powered interview preparation
